@@ -4,7 +4,7 @@
 **B.Tech CSE (IoT) · Embedded Systems & Full-Stack Engineer**
 
 <a href="https://hridoy-2812.github.io">
-  <img src="./portfolio-preview.png" alt="Hridoy Manna Portfolio Preview" width="100%" />
+  <img src="./image.png" alt="Hridoy Manna Portfolio Preview" width="100%" />
 </a>
 
 <br /><br />
